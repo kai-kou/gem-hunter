@@ -4,191 +4,191 @@
     "sourceUrl": "https://ecosyste.ms/",
     "license": "CC BY-SA 4.0",
     "sourceLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "generatedAt": "2026-09-06T21:22:20.119Z"
+    "generatedAt": "2026-12-05T21:21:07.511Z"
   },
-  "totalCount": 63083,
+  "totalCount": 63972,
   "shards": [
     {
       "registry": "cran.r-project.org",
       "ecosystem": "cran",
       "fileName": "cran-r-project-org.json",
-      "count": 3416
+      "count": 3476
     },
     {
       "registry": "crates.io",
       "ecosystem": "cargo",
       "fileName": "crates-io.json",
-      "count": 6772
+      "count": 6885
     },
     {
       "registry": "hex.pm",
       "ecosystem": "hex",
       "fileName": "hex-pm.json",
-      "count": 2116
+      "count": 2227
     },
     {
       "registry": "metacpan.org",
       "ecosystem": "cpan",
       "fileName": "metacpan-org.json",
-      "count": 1040
+      "count": 1378
     },
     {
       "registry": "npmjs.org",
       "ecosystem": "npm",
       "fileName": "npmjs-org.json",
-      "count": 9669
+      "count": 9701
     },
     {
       "registry": "nuget.org",
       "ecosystem": "nuget",
       "fileName": "nuget-org.json",
-      "count": 3231
+      "count": 3210
     },
     {
       "registry": "packagist.org",
       "ecosystem": "packagist",
       "fileName": "packagist-org.json",
-      "count": 7670
+      "count": 7679
     },
     {
       "registry": "proxy.golang.org",
       "ecosystem": "go",
       "fileName": "proxy-golang-org.json",
-      "count": 8566
+      "count": 8735
     },
     {
       "registry": "pub.dev",
       "ecosystem": "pub",
       "fileName": "pub-dev.json",
-      "count": 4184
+      "count": 4229
     },
     {
       "registry": "pypi.org",
       "ecosystem": "pypi",
       "fileName": "pypi-org.json",
-      "count": 9361
+      "count": 9400
     },
     {
       "registry": "repo1.maven.org",
       "ecosystem": "maven",
       "fileName": "repo1-maven-org.json",
-      "count": 2951
+      "count": 2930
     },
     {
       "registry": "rubygems.org",
       "ecosystem": "rubygems",
       "fileName": "rubygems-org.json",
-      "count": 4107
+      "count": 4122
     }
   ],
   "stats": {
     "byRegistry": {
       "npmjs.org": {
-        "collected": 14215,
-        "missingStars": 400,
-        "filtered": 663,
-        "deduped": 3483,
-        "kept": 9669
+        "collected": 14267,
+        "missingStars": 371,
+        "filtered": 683,
+        "deduped": 3512,
+        "kept": 9701
       },
       "pypi.org": {
-        "collected": 13064,
-        "missingStars": 206,
-        "filtered": 1518,
-        "deduped": 1979,
-        "kept": 9361
+        "collected": 13071,
+        "missingStars": 186,
+        "filtered": 1504,
+        "deduped": 1981,
+        "kept": 9400
       },
       "crates.io": {
-        "collected": 13832,
+        "collected": 13810,
         "missingStars": 223,
-        "filtered": 1466,
-        "deduped": 5371,
-        "kept": 6772
+        "filtered": 1414,
+        "deduped": 5288,
+        "kept": 6885
       },
       "rubygems.org": {
-        "collected": 14168,
-        "missingStars": 8546,
-        "filtered": 1206,
-        "deduped": 309,
-        "kept": 4107
+        "collected": 14156,
+        "missingStars": 8192,
+        "filtered": 1532,
+        "deduped": 310,
+        "kept": 4122
       },
       "packagist.org": {
-        "collected": 14509,
-        "missingStars": 290,
-        "filtered": 6183,
-        "deduped": 366,
-        "kept": 7670
+        "collected": 14515,
+        "missingStars": 289,
+        "filtered": 6194,
+        "deduped": 353,
+        "kept": 7679
       },
       "proxy.golang.org": {
-        "collected": 14422,
-        "missingStars": 179,
-        "filtered": 2895,
-        "deduped": 2782,
-        "kept": 8566
+        "collected": 14431,
+        "missingStars": 114,
+        "filtered": 2788,
+        "deduped": 2794,
+        "kept": 8735
       },
       "repo1.maven.org": {
-        "collected": 12158,
-        "missingStars": 361,
-        "filtered": 551,
-        "deduped": 8295,
-        "kept": 2951
+        "collected": 11490,
+        "missingStars": 263,
+        "filtered": 513,
+        "deduped": 7784,
+        "kept": 2930
       },
       "nuget.org": {
-        "collected": 9646,
-        "missingStars": 989,
-        "filtered": 1280,
-        "deduped": 4146,
-        "kept": 3231
+        "collected": 9466,
+        "missingStars": 812,
+        "filtered": 1286,
+        "deduped": 4158,
+        "kept": 3210
       },
       "hex.pm": {
-        "collected": 12903,
-        "missingStars": 864,
-        "filtered": 9802,
-        "deduped": 121,
-        "kept": 2116
+        "collected": 13714,
+        "missingStars": 822,
+        "filtered": 10486,
+        "deduped": 179,
+        "kept": 2227
       },
       "pub.dev": {
-        "collected": 13337,
-        "missingStars": 899,
-        "filtered": 5581,
-        "deduped": 2673,
-        "kept": 4184
+        "collected": 13208,
+        "missingStars": 799,
+        "filtered": 5494,
+        "deduped": 2686,
+        "kept": 4229
       },
       "metacpan.org": {
-        "collected": 8521,
-        "missingStars": 612,
-        "filtered": 6776,
-        "deduped": 93,
-        "kept": 1040
+        "collected": 9553,
+        "missingStars": 439,
+        "filtered": 7624,
+        "deduped": 112,
+        "kept": 1378
       },
       "cran.r-project.org": {
-        "collected": 8489,
-        "missingStars": 139,
-        "filtered": 4889,
-        "deduped": 45,
-        "kept": 3416
+        "collected": 7825,
+        "missingStars": 60,
+        "filtered": 4242,
+        "deduped": 47,
+        "kept": 3476
       }
     },
-    "totalCollected": 149264,
-    "totalUnique": 63083,
+    "totalCollected": 149506,
+    "totalUnique": 63972,
     "droppedByReason": {
-      "missing-stars": 13708,
-      "no-dependents": 15453,
-      "suspicious-zero-star": 27357,
-      "duplicate-repository": 29663
+      "missing-stars": 12570,
+      "no-dependents": 15294,
+      "suspicious-zero-star": 28466,
+      "duplicate-repository": 29204
     },
     "registryShare": {
-      "npmjs.org": 15.33,
-      "pypi.org": 14.84,
-      "crates.io": 10.74,
-      "rubygems.org": 6.51,
-      "packagist.org": 12.16,
-      "proxy.golang.org": 13.58,
-      "repo1.maven.org": 4.68,
-      "nuget.org": 5.12,
-      "hex.pm": 3.35,
-      "pub.dev": 6.63,
-      "metacpan.org": 1.65,
-      "cran.r-project.org": 5.42
+      "npmjs.org": 15.16,
+      "pypi.org": 14.69,
+      "crates.io": 10.76,
+      "rubygems.org": 6.44,
+      "packagist.org": 12,
+      "proxy.golang.org": 13.65,
+      "repo1.maven.org": 4.58,
+      "nuget.org": 5.02,
+      "hex.pm": 3.48,
+      "pub.dev": 6.61,
+      "metacpan.org": 2.15,
+      "cran.r-project.org": 5.43
     }
   }
 }
